@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "url": "https://raw.githubusercontent.com/L3TH7L420/tune-vault/main/releases/v1.0.1/TuneVault.exe",
-  "sha256": "4ed81b6c0929695aaedf65ccbb77dea3e3926959e99aede3e4569e5e8e1b7c28",
-  "notes": "Setup screen no longer closes the app"
+  "version": "1.0.2",
+  "url": "https://raw.githubusercontent.com/L3TH7L420/tune-vault/main/releases/v1.0.2/TuneVault.exe",
+  "sha256": "2b5b51b54bd9a5be9b04128245dfab3ed0a54003807e3336b298ced07c1fac21",
+  "notes": "Song requests"
 }
